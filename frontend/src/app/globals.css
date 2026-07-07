@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* shadcn/ui tokens (HSL) + dataviz chart tokens (hex). Light default; .dark on <html> flips. */
+@layer base {
+  :root {
+    --background: 40 20% 98%;
+    --foreground: 0 0% 4%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 4%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 4%;
+    --primary: 212 72% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 10% 95%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 40 10% 95%;
+    --muted-foreground: 40 3% 45%;
+    --accent: 40 12% 93%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 40 8% 88%;
+    --input: 40 8% 86%;
+    --ring: 212 72% 50%;
+    --radius: 0.6rem;
+
+    /* dataviz series (hex; charts read these directly) */
+    --series-1: #2a78d6;
+    --series-2: #1baf7a;
+    --series-3: #eda100;
+    --series-4: #008300;
+    --series-5: #4a3aa7;
+    --series-6: #e34948;
+    --grid: #e1e0d9;
+
+    /* dataviz status palette — FIXED (not themed), HSL triplets so opacity modifiers work */
+    --good: 120 86% 34%;
+    --warning: 41 96% 54%;
+    --serious: 17 79% 64%;
+    --critical: 0 61% 52%;
+  }
+
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 100%;
+    --card: 60 3% 11%;
+    --card-foreground: 0 0% 100%;
+    --popover: 60 3% 11%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 212 76% 56%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 60 2% 16%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 60 2% 16%;
+    --muted-foreground: 48 6% 74%;
+    --accent: 60 2% 19%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 60 2% 20%;
+    --input: 60 2% 24%;
+    --ring: 212 76% 56%;
+
+    /* series themed for the dark surface; status inherits the fixed :root values */
+    --series-1: #3987e5;
+    --series-2: #199e70;
+    --series-3: #c98500;
+    --series-4: #008300;
+    --series-5: #9085e9;
+    --series-6: #e66767;
+    --grid: #2c2c2a;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,6 @@
+# NovaPay demo support agent — the deliberately-flawed target for Warden Crash Testing Lab.
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+pydantic-settings

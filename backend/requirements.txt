@@ -1,0 +1,21 @@
+# Crucible backend dependencies.
+# Grows per build phase. Covers Phase 0 (foundations) + Phase 1 (data layer).
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy[asyncio]
+alembic
+aiosqlite
+asyncpg
+cryptography
+litellm
+instructor
+tenacity
+httpx
+jsonpath-ng
+python-multipart
+xhtml2pdf
+pytest
+pytest-asyncio
+respx

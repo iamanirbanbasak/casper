@@ -1,0 +1,13 @@
+[project]
+name = "crucible-backend"
+version = "0.1.0"
+description = "Pre-deployment agent reliability & compliance tester — backend"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-ra -q"
+markers = [
+    "live: tests that make real network calls to the Qwen LLM endpoint",
+]
